@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><title>Test Notify</title></head>
+<body>
+<script>
+fetch('https://futuristica.llc/futuristica-saas/FUTUR-X/FUTUR-X/api/notify.php', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({
+    mentions: ["carolina@futuristica.llc"],
+    assignee: "andres@futuristica.llc",
+    title: "Test de notificación",
+    description: "Probando API gratis"
+  })
+})
+.then(r => r.json())
+.then(console.log)
+.catch(console.error);
+</script>
+<h1>Probando notificación</h1>
+<p>Revisa la consola del navegador para ver la respuesta.</p>
+</body>
+</html>

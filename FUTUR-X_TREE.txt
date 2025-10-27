@@ -1,0 +1,11 @@
+.
+|-- FUTUR-X
+|   |-- api
+|   |   |-- assign_resource.php
+|   |   |-- notify.php
+|   |   `-- register_time.php
+|   `-- futur-x
+|       `-- api
+`-- FUTUR-X_TREE.txt
+
+4 directories, 4 files
